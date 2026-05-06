@@ -1,0 +1,8 @@
+GameProject {
+ ID "OAMapExporter"
+ GUID "68CB18D6E16D5555"
+ TITLE "OA_MapExporter"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}
